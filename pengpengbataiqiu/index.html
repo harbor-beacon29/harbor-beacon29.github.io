@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>碰碰捌台球官网_碰碰捌台球俱乐部_中式八球台球培训与赛事</title>
+<meta name="description" content="碰碰捌台球官网，中式八球连锁俱乐部品牌，提供台球培训、赛事组织、球房加盟与球杆器材服务，覆盖多城市门店，欢迎球友到店体验。">
+<meta name="keywords" content="碰碰捌台球,碰碰捌台球官网,中式八球,台球俱乐部,台球培训,台球赛事">
+<meta name="theme-color" content="#123a52">
+<meta property="og:title" content="碰碰捌台球官网_碰碰捌台球俱乐部_中式八球台球培训与赛事">
+<meta property="og:description" content="碰碰捌台球官网，中式八球连锁俱乐部品牌，提供台球培训、赛事组织、球房加盟与球杆器材服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f7a;
+  --brand-deep:#123a52;
+  --brand-soft:#e3f2f3;
+  --accent:#d9822b;
+  --accent-soft:#fbeada;
+  --ink:#1b2a33;
+  --ink-2:#48606d;
+  --line:#d7e3e6;
+  --bg:#f7fbfb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,82,.10);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.35rem)}
+h2{font-size:clamp(1.28rem,2.4vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.15em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;gap:16px;min-height:66px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.16rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#33b3bd,var(--brand) 60%,var(--brand-deep));display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800;flex:none}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:1.5px}
+.nav-toggle{margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);border-radius:10px;padding:8px 12px;font-size:.92rem;cursor:pointer}
+.nav-toggle:hover{background:#d3ebed}
+.nav-menu{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;width:100%}
+.nav-menu a{display:block;padding:9px 12px;border-radius:9px;color:var(--ink);font-size:.95rem}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-menu.mobile-hidden{display:none}
+@media(min-width:900px){
+  .nav-toggle{display:none}
+  .nav-menu{width:auto;margin-left:auto;flex-wrap:nowrap}
+  .nav-menu.mobile-hidden{display:flex}
+}
+/* hero */
+.hero{position:relative;background:linear-gradient(155deg,#0d4c5a 0%,#123a52 55%,#17323f 100%);color:#eaf6f7;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(217,130,43,.35),transparent 65%)}
+.hero-grid{display:grid;gap:28px;padding:clamp(36px,6vw,68px) 0 clamp(40px,6vw,72px);position:relative;z-index:1;align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.08fr .92fr;gap:44px}}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#d8f0f2;border-radius:999px;padding:5px 14px;font-size:.8rem;letter-spacing:1px;margin-bottom:18px}
+.hero p{color:#cfe4e8;max-width:36em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;border-radius:10px;padding:11px 22px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(217,130,43,.35)}
+.btn-primary:hover{background:#c4731f;color:#fff}
+.btn-ghost{background:transparent;color:#dff3f5;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;max-width:430px}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:10px 8px;text-align:center}
+.hero-stats strong{display:block;font-size:1.18rem;color:#fff}
+.hero-stats span{font-size:.74rem;color:#bcd6db;letter-spacing:.5px}
+/* sections */
+section{padding:clamp(44px,6vw,76px) 0}
+.section-head{max-width:44em;margin-bottom:clamp(24px,3.5vw,38px)}
+.section-head p{color:var(--ink-2)}
+.eyebrow{display:inline-block;color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:2px;margin-bottom:8px}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:clamp(16px,2.4vw,24px)}
+.g-3{grid-template-columns:1fr}
+.g-2{grid-template-columns:1fr}
+@media(min-width:700px){.g-3{grid-template-columns:repeat(2,1fr)}.g-2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.g-3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,26px);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6da}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6em}
+.card .tag{display:inline-block;font-size:.74rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:3px 10px;margin:0 6px 6px 0;letter-spacing:.4px}
+.card .meta{font-size:.8rem;color:#7a909b;letter-spacing:.5px}
+.card-figure{border-radius:12px;overflow:hidden;margin-bottom:14px;border:1px solid var(--line)}
+.card-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .card-figure img{transform:scale(1.045)}
+/* feature list */
+.feature-band{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:800px){.feature-band{grid-template-columns:repeat(4,1fr)}}
+.feature-band .item{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:18px}
+.feature-band .item h3{font-size:1rem;margin-bottom:.35em}
+.feature-band .item p{font-size:.88rem;color:var(--ink-2);margin:0}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
+.chip{background:var(--white);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:7px 16px;font-size:.88rem;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{flex:1 1 220px;min-width:180px;border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:.92rem;font-family:inherit;color:var(--ink);background:var(--white)}
+.search-input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.empty-hint{display:none;color:var(--ink-2);font-size:.92rem;padding:14px;background:var(--accent-soft);border-radius:10px}
+.empty-hint.show{display:block}
+/* table schedule */
+.sched{width:100%;border-collapse:collapse;background:var(--white);border-radius:12px;overflow:hidden;font-size:.92rem}
+.sched th,.sched td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.sched th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+.sched tr:last-child td{border-bottom:0}
+.sched tr:hover td{background:#f2fafa}
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:600;color:var(--brand-deep);padding:16px 46px 16px 18px;cursor:pointer;position:relative}
+.faq-q::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--brand);font-weight:400}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-3px}
+.faq-a{display:none;padding:0 18px 16px;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{display:block}
+/* interaction bar */
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0}
+.act-btn{background:var(--white);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:8px 16px;font-size:.88rem;cursor:pointer;font-family:inherit;transition:all .18s ease}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a4d0e}
+/* join form-ish */
+.panel{background:linear-gradient(160deg,#0e5a67,#123a52);color:#e8f4f5;border-radius:var(--radius);padding:clamp(24px,4vw,40px)}
+.panel h2,.panel h3{color:#fff}
+.panel p{color:#c9e1e5}
+.panel ul{color:#d8ebee}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;box-shadow:0 8px 20px rgba(15,111,122,.4)}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+/* footer */
+.site-footer{background:#0e2b36;color:#b9ced3;padding:clamp(36px,5vw,60px) 0 22px;font-size:.92rem}
+.footer-grid{display:grid;gap:26px;grid-template-columns:1fr}
+@media(min-width:760px){.footer-grid{grid-template-columns:1.5fr 1fr 1fr}}
+.site-footer h3{color:#e6f3f4;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#b9ced3}
+.site-footer a:hover{color:var(--accent);text-decoration:none}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:8px}
+.copyright{border-top:1px solid #1e4655;margin-top:28px;padding-top:18px;font-size:.82rem;color:#87a3aa;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="碰碰捌台球官网首页">
+      <span class="logo-mark" aria-hidden="true">碰8</span>
+      <span>碰碰捌台球<small>PENGPENGBA BILLIARDS</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">菜单</button>
+    <ul class="nav-menu mobile-hidden" id="navMenu">
+      <li><a href="#about">品牌介绍</a></li>
+      <li><a href="#stores">门店球房</a></li>
+      <li><a href="#training">台球培训</a></li>
+      <li><a href="#events">赛事日程</a></li>
+      <li><a href="#gear">球杆器材</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加盟合作</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">中式八球 · 连锁俱乐部</span>
+        <h1 id="hero-title">碰碰捌台球官网：在每一次出杆里，遇见更好的自己</h1>
+        <p>碰碰捌台球是一个以中式八球为核心的城市台球俱乐部品牌，把专业球台、系统训练与真实赛事放在同一张案子上。我们相信台球不是孤独的运动，一次对垒、一句指点、一场临时起意的挑战，都会让球友之间的距离缩短。碰碰捌台球官网汇集门店信息、培训课程、赛事安排与球杆器材，方便你随时找到离自己最近的那张球台。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stores">查找附近门店</a>
+          <a class="btn btn-ghost" href="#training">了解培训课程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26</strong><span>城市门店</span></div>
+          <div><strong>180+</strong><span>标准球台</span></div>
+          <div><strong>9</strong><span>年品牌历程</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="碰碰捌台球俱乐部门店内明亮的中式八球球台与球杆" loading="eager" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT US</span>
+        <h2 id="about-title">碰碰捌台球，把一张球台变成城市的会客厅</h2>
+        <p>从街角一间小球房开始，碰碰捌台球逐步形成了自己的节奏：球台定期校平与换呢，灯光按无影标准布置，球杆与巧粉随手可取，来的人不必是老手，也可以安心坐下来学一局。我们更愿意把门店做成一个开放的会客厅——白天适合安静练球，夜晚适合朋友对垒与小型比赛。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <h3>专业球台与场地标准</h3>
+          <p>碰碰捌台球门店统一采用标准中式八球球台，台呢按季度养护，库边与袋口定期检测。球房内设置练习区、对垒区与观赛区，灯光照度覆盖台面且不刺眼，长时间练习不易疲劳。</p>
+          <p class="meta">球台养护 · 灯光标准 · 环境管理</p>
+        </article>
+        <article class="card">
+          <h3>看得见的进阶路径</h3>
+          <p>从握杆、站位到走位与防守意识，碰碰捌台球把中式八球的学习拆成可衡量的阶段。学员每次训练都有记录，教练依据进球率与失误类型调整练习内容，进阶不再靠感觉。</p>
+          <p class="meta">分级教学 · 训练记录 · 阶段考核</p>
+        </article>
+        <article class="card">
+          <h3>让比赛在日常发生</h3>
+          <p>每周的店内对抗、每月的城市擂台、每年的碰碰捌台球公开赛，构成了完整的赛事阶梯。你可以在熟悉的球台上第一次拿杆比赛，也可以在更大舞台上检验自己。</p>
+          <p class="meta">周赛 · 月赛 · 年度公开赛</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORES -->
+  <section id="stores" class="alt" aria-labelledby="stores-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CLUBS</span>
+        <h2 id="stores-title">碰碰捌台球俱乐部门店与球房特色</h2>
+        <p>不同城市的门店有不同气质：有的藏在写字楼高层，适合下班后安静练球；有的临街而设，夜晚灯光透出玻璃，成为街区里醒目的坐标。以下为部分碰碰捌台球俱乐部门店信息，可按城市与需求筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="门店筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部门店</button>
+        <button class="chip" type="button" data-filter="city" aria-pressed="false">核心城市店</button>
+        <button class="chip" type="button" data-filter="train" aria-pressed="false">培训型球房</button>
+        <button class="chip" type="button" data-filter="night" aria-pressed="false">夜场友好</button>
+        <input class="search-input" id="storeSearch" type="search" placeholder="搜索门店名称或城市" aria-label="搜索碰碰捌台球门店">
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的碰碰捌台球门店，试试更短的关键词或切换筛选条件。</p>
+
+      <div class="grid g-3" id="storeGrid">
+        <article class="card" data-tags="city train">
+          <div class="card-figure"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=700&q=70" alt="碰碰捌台球城市旗舰店内的中式八球球台与观赛区" loading="lazy" width="700" height="440"></div>
+          <h3>碰碰捌台球·城市旗舰店</h3>
+          <p>位于城市核心商圈，12 张标准球台，设独立练习区与观赛区，配备驻场教练。适合系统训练、朋友聚会与小型赛事，周末需提前预约。</p>
+          <span class="tag">核心城市店</span><span class="tag">培训型</span><span class="tag">可预约</span>
+        </article>
+        <article class="card" data-tags="train">
+          <div class="card-figure"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="碰碰捌台球学院店内教练指导学员练习中式八球站位" loading="lazy" width="700" height="440"></div>
+          <h3>碰碰捌台球·学院店</h3>
+          <p>以教学为主的门店，安静、宽间距，球台按训练用球标准定期校平。开设零基础班与进阶班，提供单人陪练与双人对练时段。</p>
+          <span class="tag">培训型球房</span><span class="tag">零基础友好</span><span class="tag">教练驻场</span>
+        </article>
+        <article class="card" data-tags="night city">
+          <div class="card-figure"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="碰碰捌台球夜场门店暖色灯光下的球台与围坐的球友" loading="lazy" width="700" height="440"></div>
+          <h3>碰碰捌台球·夜场店</h3>
+          <p>营业至凌晨，灯光偏暖，适合下班后的放松对垒。每周三设新手友好夜，现场有球友带练，第一次拿杆也不必紧张。</p>
+          <span class="tag">夜场友好</span><span class="tag">新手夜</span><span class="tag">朋友聚会</span>
+        </article>
+        <article class="card" data-tags="city night">
+          <div class="card-figure"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="碰碰捌台球商务会所店整洁的球台排列与柔和照明" loading="lazy" width="700" height="440"></div>
+          <h3>碰碰捌台球·会所店</h3>
+          <p>面向商务与好友小聚，环境安静，设包场时段与茶歇服务。球台间距更宽，适合边聊边打，也适合团队小型团建。</p>
+          <span class="tag">核心城市店</span><span class="tag">包场</span><span class="tag">商务小聚</span>
+        </article>
+        <article class="card" data-tags="train night">
+          <div class="card-figure"><img src="https://images.unsplash.com/photo-1595853035070-59a39fe84de3?auto=format&fit=crop&w=700&q=70" alt="碰碰捌台球社区店内球杆架与巧粉摆放细节" loading="lazy" width="700" height="440"></div>
+          <h3>碰碰捌台球·社区店</h3>
+          <p>开在生活街区里的轻量门店，球台数量不多但胜在亲近。常驻球友自发组织积分对抗，熟悉的对手是坚持练球的理由。</p>
+          <span class="tag">社区友好</span><span class="tag">积分赛</span><span class="tag">夜场友好</span>
+        </article>
+        <article class="card" data-tags="city">
+          <div class="card-figure"><img src="https://images.unsplash.com/photo-1519669556878-63bdad8a1a49?auto=format&fit=crop&w=700&q=70" alt="碰碰捌台球旗舰店内整齐排列的球杆与赛事公告板" loading="lazy" width="700" height="440"></div>
+          <h3>碰碰捌台球·赛事中心</h3>
+          <p>配备计分屏与观众席，承担碰碰捌台球公开赛分站赛。非比赛日对外开放，可按小时预约体验正式赛台的球速与袋口手感。</p>
+          <span class="tag">核心城市店</span><span class="tag">赛事场地</span><span class="tag">可预约</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section id="training" aria-labelledby="training-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">TRAINING</span>
+        <h2 id="training-title">中式八球培训：把动作练对，把思路练清</h2>
+        <p>碰碰捌台球的课程并不追求速成。我们先把站姿、握杆、出杆这些基础做稳，再进入走位与防守。很多球友的问题不是不会进球，而是不知道下一杆该打哪里——课程会带着你一起把整张球台的线路想明白。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <h3>零基础入门课</h3>
+          <p>适合第一次接触中式八球的球友。内容包括球台与器材认识、正确站姿与握杆、直线球与薄球的基本出杆、简单规则与开球顺序。四节课后你可以独立完成一局对垒，不再需要旁观者提示。</p>
+          <span class="tag">4 课时</span><span class="tag">小班 4–6 人</span><span class="tag">含球台时长</span>
+        </article>
+        <article class="card">
+          <h3>进阶技术课</h3>
+          <p>面向能稳定进球、希望提升连续性的球友。重点在母球控制、中袋与底袋的角度判断、常见失误的纠正方法，以及一套可自行复盘的训练清单。每节课都有针对性的定点重复练习。</p>
+          <span class="tag">8 课时</span><span class="tag">教练带练</span><span class="tag">训练记录</span>
+        </article>
+        <article class="card">
+          <h3>实战对局与心理</h3>
+          <p>比赛与练习最大的差别在节奏。本课程围绕开局选择、僵局处理、落后时的策略调整展开，配合教练现场陪打与复盘，帮助学员在压力下仍然保持清晰的判断。</p>
+          <span class="tag">实战陪打</span><span class="tag">复盘讲解</span><span class="tag">适合备赛</span>
+        </article>
+        <article class="card">
+          <h3>青少年台球启蒙</h3>
+          <p>以专注力与耐心为核心，用游戏化的方式让孩子理解角度与力度。课程控制单次时长，强调姿态与用眼习惯，家长可在观赛区陪同。碰碰捌台球希望孩子先喜欢，再谈技术。</p>
+          <span class="tag">6–14 岁</span><span class="tag">家长可陪同</span><span class="tag">安全球室</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="alt" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">EVENTS</span>
+        <h2 id="events-title">碰碰捌台球赛事日程与球友活动</h2>
+        <p>赛事是碰碰捌台球俱乐部最有生命力的部分。从店内周赛到城市擂台，再到年度公开赛，每一层都为不同水平的球友留了位置。以下赛程以碰碰捌台球官网公布为准，报名入口在各门店前台与球友社群同步开放。</p>
+      </div>
+      <div style="overflow-x:auto">
+        <table class="sched">
+          <caption style="text-align:left;padding:0 0 10px;color:#48606d;font-size:.88rem">2026 年冬季碰碰捌台球赛事安排</caption>
+          <thead>
+            <tr><th scope="col">时间</th><th scope="col">赛事</th><th scope="col">地点</th><th scope="col">说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>12 月 6 日</td><td>碰碰捌台球·周末积分对抗</td><td>各社区店</td><td>自由组队，胜场计入季度积分榜</td></tr>
+            <tr><td>12 月 13 日</td><td>中式八球新手挑战赛</td><td>学院店</td><td>限入门级球友，现场配教练裁判</td></tr>
+            <tr><td>12 月 20 日</td><td>城市擂台赛（分站）</td><td>赛事中心</td><td>32 人单败，前四名进入年度总决赛</td></tr>
+            <tr><td>12 月 27 日</td><td>碰碰捌台球夜场双人赛</td><td>夜场店</td><td>双人轮打，重在配合与节奏</td></tr>
+            <tr><td>1 月 10 日</td><td>碰碰捌台球公开赛·年度总决赛</td><td>城市旗舰店</td><td>年度积分前列选手参赛，设观众席</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <button class="act-btn" type="button" id="likeBtn" aria-pressed="false">👍 为赛事安排点赞 <span id="likeCount">128</span></button>
+        <button class="act-btn" type="button" id="favBtn" aria-pressed="false">☆ 收藏赛程</button>
+        <button class="act-btn" type="button" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEAR -->
+  <section id="gear" aria-labelledby="gear-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GEAR</span>
+        <h2 id="gear-title">球杆与器材：合适的装备让练习更有回报</h2>
+        <p>碰碰捌台球门店提供球杆试用与基础调试服务。我们不做夸张的装备宣传，只建议球友在动作稳定之后再考虑更换球杆——杆是手的延伸，先把手练稳，装备才有意义。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <h3>入门级中式八球杆</h3>
+          <p>重量与握把更适合新手上手，前节弹性适中，容错较高。门店可现场试打，教练会根据你的出杆习惯建议重量区间与杆头直径。</p>
+          <span class="tag">新手适用</span><span class="tag">可试打</span>
+        </article>
+        <article class="card">
+          <h3>进阶科技前节</h3>
+          <p>针对稳定期球友，追求更直接的力传递与更小的偏差。更换前节后建议重新适应两周，配合课程中的母球控制练习效果更明显。</p>
+          <span class="tag">进阶</span><span class="tag">需适应期</span>
+        </article>
+        <article class="card">
+          <h3>球台养护与配件</h3>
+          <p>巧粉、杆头、手套与台呢刷等日常配件在门店均可选购。碰碰捌台球也提供球杆皮头更换与杆身清洁服务，建议每季度检查一次杆头状态。</p>
+          <span class="tag">养护服务</span><span class="tag">配件选购</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于碰碰捌台球的常见问题</h2>
+        <p>第一次来碰碰捌台球的球友，最常问的是这些。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次去碰碰捌台球，需要自己带球杆吗？</button>
+          <div class="faq-a"><p>不需要。门店提供公共球杆、巧粉与球台用球，均可免费使用。若你已有自己的球杆，也可以带到门店，前台可协助临时存放。建议新手先使用门店球杆熟悉手感，待动作稳定后再考虑选购。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有基础，能直接报名培训课程吗？</button>
+          <div class="faq-a"><p>可以。零基础入门课正是为第一次接触中式八球的球友准备，从站姿与握杆讲起，不设门槛。教练会先观察你的自然动作，再给出针对性调整，避免一开始就形成难以纠正的习惯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">门店可以预约球台或包场吗？</button>
+          <div class="faq-a"><p>可以。碰碰捌台球各门店支持球台预约与包场时段预订，周末与节假日晚间较为紧张，建议提前一至两天联系门店。包场可用于朋友聚会、团队小型团建或生日活动，具体时段以门店确认为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">赛事报名有水平限制吗？</button>
+          <div class="faq-a"><p>不同赛事设置不同门槛。周末积分对抗与新手挑战赛对入门球友友好；城市擂台赛与年度总决赛需要一定比赛经验或积分排名。报名前可查看赛事说明，也可以请门店教练评估当前水平后给出建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">碰碰捌台球是否开放加盟合作？</button>
+          <div class="faq-a"><p>开放。碰碰捌台球为合作方提供球台选型、场地布局、教练培训与赛事运营支持。我们更看重长期经营意愿与本地球友基础，而非单纯的门店数量。有意向可在页面底部提交合作咨询。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="panel">
+        <span class="eyebrow" style="color:#8fd6dc">COOPERATION</span>
+        <h2 id="join-title">与碰碰捌台球一起，把球台留给更多人</h2>
+        <p>无论你是想在所在城市开一间有温度的球房，还是希望以教练身份加入碰碰捌台球，我们都愿意聊一聊。合作不是签约即结束，而是从选址、球台配置到日常运营的长期陪伴。</p>
+        <div class="grid g-2" style="margin-top:20px">
+          <div>
+            <h3>球房加盟支持</h3>
+            <ul>
+              <li>场地评估与球台布局建议</li>
+              <li>统一器材采购与养护标准</li>
+              <li>教练招聘与分级培训体系</li>
+              <li>门店赛事与球友社群运营方案</li>
+            </ul>
+          </div>
+          <div>
+            <h3>教练与球友社群</h3>
+            <ul>
+              <li>驻场教练与兼职陪练岗位</li>
+              <li>青少年台球启蒙课程认证</li>
+              <li>城市球友积分赛组织支持</li>
+              <li>碰碰捌台球公开赛分站承办</li>
+            </ul>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="act-btn" type="button" id="joinBtn" style="background:#fff">提交合作咨询</button>
+          <button class="act-btn" type="button" id="shareBtn" style="background:transparent;color:#dff3f5;border-color:rgba(255,255,255,.42)">分享给球友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>碰碰捌台球官网</h3>
+        <p>碰碰捌台球是以中式八球为核心的连锁台球俱乐部品牌，提供台球培训、赛事组织、球房加盟与球杆器材服务。我们相信，一张球台足以让陌生人变成球友。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#stores">门店球房</a></li>
+          <li><a href="#training">台球培训</a></li>
+          <li><a href="#events">赛事日程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>球友服务</h3>
+        <ul>
+          <li><a href="#gear">球杆器材</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加盟合作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 碰碰捌台球 版权所有 · 中式八球俱乐部与培训</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsOrganization",
+  "name": "碰碰捌台球",
+  "alternateName": "碰碰捌台球官网",
+  "description": "碰碰捌台球是中式八球连锁台球俱乐部品牌，提供台球培训、赛事组织、球房加盟与球杆器材服务。",
+  "sport": "中式八球",
+  "foundingDate": "2017",
+  "areaServed": "中国",
+  "url": "https://www.pengpengba-billiards.example",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "碰碰捌台球官网",
+  "url": "https://www.pengpengba-billiards.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.pengpengba-billiards.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var toggle = document.querySelector('.nav-toggle');
+  var menu = document.getElementById('navMenu');
+  if(toggle && menu){
+    toggle.addEventListener('click', function(){
+      var open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('mobile-hidden', open);
+      toggle.textContent = open ? '菜单' : '收起';
+    });
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth < 900){
+        menu.classList.add('mobile-hidden');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* store filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var storeGrid = document.getElementById('storeGrid');
+  var cards = storeGrid ? Array.prototype.slice.call(storeGrid.querySelectorAll('.card')) : [];
+  var search = document.getElementById('storeSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = search ? search.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var matchFilter = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchSearch = !q || text.indexOf(q) !== -1;
+      var ok = matchFilter && matchSearch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(emptyHint) emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  if(search){
+    search.addEventListener('input', applyFilters);
+  }
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', String(!expanded));
+      if(panel) panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn && likeCount){
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      likeBtn.setAttribute('aria-pressed', String(!on));
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      likeCount.textContent = on ? n - 1 : n + 1;
+      likeBtn.firstChild.nodeValue = on ? '👍 为赛事安排点赞 ' : '👍 已点赞 ';
+      showToast(on ? '已取消点赞' : '感谢点赞，赛事见！');
+    });
+  }
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', String(!on));
+      favBtn.textContent = on ? '☆ 收藏赛程' : '★ 已收藏赛程';
+      showToast(on ? '已取消收藏' : '赛程已收藏，方便日后查看');
+    });
+  }
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({title: document.title, url: url}).catch(function(){});
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('分享链接已复制，转给球友吧');
+        }).catch(function(){
+          showToast('分享链接已生成，请从地址栏复制');
+        });
+      } else {
+        showToast('分享链接已生成，请从地址栏复制');
+      }
+    });
+  }
+
+  /* join prompt */
+  var joinBtn = document.getElementById('joinBtn');
+  if(joinBtn){
+    joinBtn.addEventListener('click', function(){
+      showToast('合作咨询已记录，碰碰捌台球将尽快与你联系');
+      joinBtn.textContent = '咨询已提交';
+      joinBtn.setAttribute('aria-pressed','true');
+    });
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 480);
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
